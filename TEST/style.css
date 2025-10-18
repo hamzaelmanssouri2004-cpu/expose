@@ -1,0 +1,65 @@
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+    background-image: url('6.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: #333;
+      }
+
+      h1 {
+        text-align: center;
+        color: #0055ff; /* couleur bleue pour le titre principal */
+      }
+
+      h3 {
+        color: #48a1fa; /* couleur bleue pour les sous-titres */
+        margin-top: 30px; /* espace au-dessus des sous-titres */
+      }
+
+      p {
+        margin-bottom: 20px; /* espace entre les paragraphes */
+        text-align: justify; /* justifie le texte */
+        color: #000000; /* couleur du texte */
+        text-indent: 20px; /* indentation de la première ligne */
+        stroke: #000000;/* autres styles */ 
+        
+      }
+
+      .ai-image {
+        display: block;        /* pour centrer l'image */
+        margin: 20px auto;     /* centre horizontalement et espace vertical */
+        max-width: 80%;        /* largeur maximale de 80% du conteneur */
+        height: auto;          /* conserve les proportions */
+        border-radius: 10px;   /* coins arrondis pour un style sympa */
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* optionnel : ombre */
+      }
+      .ai-table {
+  width: 100%;              /* prend toute la largeur */
+  border-collapse: collapse; /* supprime les doubles bordures */
+  margin: 20px 0;           /* espace vertical autour du tableau */
+}
+
+.ai-table th, .ai-table td {
+  border: 1px solid #000000;   /* bordures simples */
+  padding: 10px;            /* espace à l’intérieur des cellules */
+  text-align: left;          /* texte aligné à gauche */
+}
+
+.ai-table th {
+  background-color: #037cf5; /* couleur d’en-tête */
+  color: #ff0000;
+}
+
+.ai-table tr {
+  background-color: #f0f0f0; /* couleur d’en-tête */
+  color: #ff0000;
+}
+
+.ai-table tr:hover {
+  background-color: #ffffff; /* couleur d’en-tête */
+    color: #ff0000;
+}
